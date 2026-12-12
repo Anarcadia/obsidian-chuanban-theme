@@ -4,6 +4,14 @@ All notable changes to **`chuanban`** are documented in this file.
 
 ---
 
+## [1.0.5] - 2026-12-12
+
+### Added / 新增
+- **Right-Sidebar Full-Width Docked Status Bar（右下方状态栏：右侧边栏全宽停靠）**:
+  - Anchored `.status-bar` across the full width beneath the expanded right sidebar using CSS Anchor Positioning (`--ob-right-sidebar`) so it sits cleanly below right-sidebar panels (such as Claudian), automatically restoring when the right sidebar is collapsed.
+
+---
+
 ## [1.0.4] - 2026-11-10
 
 ### Fixed / 修复

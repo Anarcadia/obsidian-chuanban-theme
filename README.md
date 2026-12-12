@@ -45,6 +45,8 @@ For the best typography experience on macOS / Windows / Linux:
 
 See [CHANGELOG.md](CHANGELOG.md) for full details.
 
+- **`v1.0.5` (2026-12-12)** — **Right-Sidebar Full-Width Docked Status Bar (右下方状态栏：右侧边栏全宽停靠)**:
+  - Docked `.status-bar` cleanly across the full width beneath the expanded right sidebar via CSS Anchor Positioning (reserving bottom space for right-sidebar panels such as Claudian), automatically restoring when the right sidebar is collapsed.
 - **`v1.0.4` (2026-11-10)** — **Windows Crisp CJK Fallback & Native Font Picker Integration (补齐 Windows 裸机微软雅黑/思源黑体清晰回退链，并全面打通 Obsidian 原生字体选择菜单)**:
   - Added `Source Han Sans SC` / `Noto Sans CJK SC` and `Microsoft YaHei UI` / `Microsoft YaHei` before `monospace` in `--ag-font-content`, `--ag-font-ui`, and `--ag-font-mono` so bare Windows systems without `Sarasa Mono Slab SC` never fall back to thin `NSimSun` (新宋体).
   - Fixed `--font-text-override` comma-list resolution across `--font-text`, `--font-interface`, `--font-monospace`, and `.preset-songti-serif` so custom fonts chosen in Obsidian `Settings → Appearance → Font` take effect immediately.

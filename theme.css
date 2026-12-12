@@ -1,7 +1,7 @@
 /* ==============================================================================
    chuanban — Warm Editorial & Long-Form Writing Theme for Obsidian
    Author: chuanban (https://github.com/Anarcadia)
-   Version: 1.0.3
+   Version: 1.0.5
    License: MIT
    Description: 专为小说创作与长篇深度非虚构写作定制的 Obsidian 原生独立主题。
                 融合现代人文编辑室与实体书卷排版哲学，
@@ -1988,3 +1988,48 @@ body .popover.hover-popover .markdown-rendered pre {
   padding: 6px 8px !important;
 }
 
+/* ==============================================================================
+   12. 右下方状态栏：右侧边栏全宽停靠（收起侧栏自动还原）
+   ============================================================================== */
+
+:root {
+  --ob-right-status-bar-height: 28px;
+}
+
+/* 右侧边栏展开时声明锚点，并在底部腾出与状态栏等高空间，垫在 Claudian 等侧栏面板正下方 */
+.workspace-split.mod-right-split:not(.is-sidedock-collapsed) {
+  anchor-name: --ob-right-sidebar;
+  padding-bottom: var(--ob-right-status-bar-height);
+  box-sizing: border-box;
+}
+
+/* 右侧边栏展开时：状态栏横贯右侧边栏全宽；收起侧栏自动还原 */
+body:has(.workspace-split.mod-right-split:not(.is-sidedock-collapsed)) .status-bar {
+  position: fixed !important;
+  position-anchor: --ob-right-sidebar;
+  left: anchor(left) !important;
+  right: anchor(right) !important;
+  bottom: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  height: var(--ob-right-status-bar-height) !important;
+  min-height: var(--ob-right-status-bar-height) !important;
+  box-sizing: border-box !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  padding: 0 12px !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+
+  border-radius: 0 !important;
+  border-top: 1px solid var(--status-bar-border-color) !important;
+  border-left: 1px solid var(--divider-color) !important;
+  border-right: none !important;
+  border-bottom: none !important;
+  background-color: var(--status-bar-background) !important;
+  color: var(--status-bar-text-color) !important;
+  z-index: 25 !important;
+}
