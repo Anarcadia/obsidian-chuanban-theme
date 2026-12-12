@@ -4,6 +4,8 @@
 
 **chuanban** is a warm, high-contrast paper-and-ink light theme crafted for novelists, essayists, and deep long-form writers in Obsidian. It combines warm ivory and oat paper surfaces, terracotta accents, tactile ink-softening typography, and high-density page preview popovers.
 
+> **Related Themes & Full Workbench**: This repository maintains the standalone, pure-CSS Obsidian Community Theme (`chuanban`). Also check out sibling standalone themes [**`chuanban-green`**](https://github.com/Anarcadia/chuanban-highcontrast-green) (Botanical Editorial Neo-Brutalism) and [**`chuanban-notionlikeHC`**](https://github.com/Anarcadia/chuanban-notionlikeHC) (Notion Light & Dark High Contrast), or the all-in-one [**`obsidian-chuanban-suite`**](https://github.com/Anarcadia/obsidian-chuanban-suite) workbench bundle (with companion UI plugins, snippets & font installer).
+
 ---
 
 ## ✨ Key Features / 核心特性
